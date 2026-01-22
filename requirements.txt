@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+groq
+
+langgraph
+langchain-core
+
+fastmcp
+httpx
+
+pydantic
+python-dotenv
+streamlit
